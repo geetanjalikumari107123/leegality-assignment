@@ -4,7 +4,8 @@ A responsive product listing and detail application built with React, TypeScript
 
 ## Features
 
-- Product listing page with a left filter panel and right product grid`n- Reusable components for filters, product cards, pagination, and status states
+- Product listing page with a left filter panel and right product grid
+- Reusable components for filters, product cards, pagination, and status states
 - Product detail route at `/product/:id`
 - Dynamic category filter from `https://dummyjson.com/products/categories`
 - Price range filtering with min and max inputs
