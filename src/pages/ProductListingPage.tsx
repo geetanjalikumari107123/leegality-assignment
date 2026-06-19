@@ -256,8 +256,6 @@ export function ProductListingPage({ onOpenProduct }: ProductListingPageProps) {
         }
         onSearchValueChange={setSearchInput}
         onSearchSubmit={submitSearch}
-        showFilterButton={showFilters}
-        onFilterClick={() => setIsMobileFilterOpen(true)}
       />
 
       {showFilters && (
