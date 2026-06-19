@@ -3,7 +3,6 @@
   Menu,
   Search,
   ShoppingCart,
-  SlidersHorizontal,
   User,
 } from "lucide-react";
 import type React from 'react'
@@ -17,8 +16,6 @@ type AppHeaderProps = {
   onCategoryChange?: (category: string) => void;
   onSearchValueChange: (value: string) => void;
   onSearchSubmit: () => void;
-  onFilterClick?: () => void;
-  showFilterButton?: boolean;
 };
 
 export function AppHeader({
@@ -28,8 +25,6 @@ export function AppHeader({
   onCategoryChange,
   onSearchValueChange,
   onSearchSubmit,
-  onFilterClick,
-  showFilterButton = false,
 }: AppHeaderProps) {
   const handleSubmit: React.SubmitEventHandler<HTMLFormElement> = (event) => {
     event.preventDefault();
@@ -105,31 +100,6 @@ export function AppHeader({
           </nav>
         </div>
       </header>
-
-      <nav className="mobile-footer" aria-label="Mobile actions">
-        <button type="button" aria-label="Menu">
-          <Menu size={24} aria-hidden="true" />
-          <span>Menu</span>
-        </button>
-        {showFilterButton && (
-          <button type="button" aria-label="Filters" onClick={onFilterClick}>
-            <SlidersHorizontal size={24} aria-hidden="true" />
-            <span>Filters</span>
-          </button>
-        )}
-        <button type="button" aria-label="Cart">
-          <ShoppingCart size={24} aria-hidden="true" />
-          <span>Cart</span>
-        </button>
-        <button type="button" aria-label="Account">
-          <CircleUserRound size={24} aria-hidden="true" />
-          <span>Account</span>
-        </button>
-        <button type="button" aria-label="Profile">
-          <User size={24} aria-hidden="true" />
-          <span>Profile</span>
-        </button>
-      </nav>
     </>
   );
 }
